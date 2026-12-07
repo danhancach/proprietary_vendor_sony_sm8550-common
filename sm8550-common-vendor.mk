@@ -213,7 +213,6 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.somc.hardware.aidlmiscta-somc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.aidlmiscta-somc.rc \
-    vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.somc.hardware.miscta@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.miscta@1.0-service.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/izat.conf:$(TARGET_COPY_OUT_VENDOR)/etc/izat.conf \
@@ -1045,7 +1044,6 @@ PRODUCT_PACKAGES += \
     vendor.semc.system.idd@1.1 \
     vendor.somc.hardware.aidlmiscta-V1-ndk_platform \
     vendor.somc.hardware.aidlradio-V1-ndk \
-    vendor.somc.hardware.miscta@1.0 \
     vendor.somc.hardware.nfc@1.0 \
     vendor.somc.hardware.radio@1.0 \
     vendor.somc.hardware.security.secd@1.1 \
@@ -1330,7 +1328,6 @@ PRODUCT_PACKAGES += \
     vendor.semc.hardware.spc-service \
     vendor.semc.system.idd@1.1-service \
     vendor.somc.hardware.aidlmiscta-service.somc \
-    vendor.somc.hardware.miscta@1.0-service \
     iddd \
     ims_rtp_daemon \
     imsdaemon \
