@@ -20,7 +20,7 @@ service vendor.shsusrd /system/vendor/bin/shsusrd 0x22819000 0x0A
     class main
     user radio
     group radio
-    capabilities NET_ADMIN
+    capabilities NET_ADMIN NET_RAW
     disabled
 
 on property:persist.vendor.data.shsusr_load=1
