@@ -1,17 +1,7 @@
- # Copyright (c) 2019-2020 Qualcomm Technologies, Inc.
- # All Rights Reserved.
- # Confidential and Proprietary - Qualcomm Technologies, Inc.
-
+# Dich vu AIDL VPP (bo IAidlSwiqi va disabled cho pdx237)
 service vendor.vppservice /vendor/bin/vppservice
     class hal
     user media
     group camera system
-
-    # HIDL interfaces
-    interface vendor.qti.hardware.vpp@2.0::IHidlVppService vppService
-
-    # don't auto restart
+    interface aidl vendor.qti.hardware.vpp.IVppService/default
     oneshot
-
-    # start only when requested (uncomment below to disable service at boot)
-    # disabled
