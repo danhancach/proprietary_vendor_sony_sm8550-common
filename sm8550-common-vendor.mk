@@ -187,27 +187,17 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.qti.diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.diag.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.qti.esepowermanager@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.esepowermanager@1.1-service.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/init.qccvendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qccvendor.rc \
-    vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc \
+    vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc \
     vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml \
-    vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml \
-    vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml \
-    vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.vpp-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.qti.hardware.vpp-service.xml \
     vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/qesdk-manager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/qesdk-manager.xml \
     vendor/sony/sm8550-common/proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml \
     vendor/sony/sm8550-common/proprietary/vendor/bin/qcc-vendor:$(TARGET_COPY_OUT_VENDOR)/bin/qcc-vendor \
-    vendor/sony/sm8550-common/proprietary/vendor/bin/hw/qconfigservice:$(TARGET_COPY_OUT_VENDOR)/bin/hw/qconfigservice \
-    vendor/sony/sm8550-common/proprietary/vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.capabilityconfigstore-service \
-    vendor/sony/sm8550-common/proprietary/vendor/bin/vppservice:$(TARGET_COPY_OUT_VENDOR)/bin/vppservice \
     vendor/sony/sm8550-common/proprietary/vendor/bin/qesdk-manager:$(TARGET_COPY_OUT_VENDOR)/bin/qesdk-manager \
     vendor/sony/sm8550-common/proprietary/vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.servicetrackeraidl-service \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.qccvndhal_aidl-halimpl.so \
-    vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.qconfig-V1-ndk.so \
-    vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.hardware.capabilityconfigstore-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.capabilityconfigstore-V1-ndk.so \
-    vendor/sony/sm8550-common/proprietary/vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.qti.hardware.capabilityconfigstore-impl.so \
-    vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.hardware.vpp-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.vpp-V1-ndk.so \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/libqesdoem_query_sys.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqesdoem_query_sys.so \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/libqesdk_manager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqesdk_manager.so \
     vendor/sony/sm8550-common/proprietary/vendor/lib64/vendor.qti.qesdhal-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.qesdhal-impl.so \
@@ -968,9 +958,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter@1.0 \
     vendor.qti.hardware.tui_comm@1.0 \
+    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
+    vendor.qti.hardware.qconfig@1.0 \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     vendor.qti.hardware.vpp@1.3 \
+    vendor.qti.hardware.vpp@2.0 \
     vendor.qti.hardware.wifidisplaysession@1.0_vendor \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     vendor.qti.ims.callcapability@1.0 \
@@ -1260,9 +1253,13 @@ PRODUCT_PACKAGES += \
     android.hardware.drm-service.widevine \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.security.keymint-service-qti \
+    qconfigservice \
     qcrilNrd \
     vendor.qti.esepowermanager@1.1-service \
+    vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.factory@1.0-service \
+    vendor.qti.hardware.qconfig@1.0-service.xml \
+    vendor.qti.hardware.vpp@2.0-service.xml \
     vendor.qti.hardware.perf-hal-service \
     vendor.qti.hardware.qteeconnector@1.0-service \
     vendor.qti.hardware.soter@1.0-service \
@@ -1329,6 +1326,7 @@ PRODUCT_PACKAGES += \
     vendor.dpmd \
     vendor.qti.qspmhal@1.0-service \
     vendor_modprobe \
+    vppservice \
     wifidisplayhalservice \
     xtra-daemon \
     xtwifi-client \
